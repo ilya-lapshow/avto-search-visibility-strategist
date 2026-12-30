@@ -1,7 +1,7 @@
 ---
 name: avto-search-visibility-strategist
 description: "Выяснить, как читатели находят материалы через поиск и ответы ИИ, и спланировать проверку улучшений."
-license: "AutoStudio.io | AS45-EFDCEF3EBA81D67B6686 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-EFDCEF3EBA81D67B6686 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Стратег поисковой видимости и цитируемости в ИИ
 Выяснить, как читатели находят материалы через поиск и ответы ИИ, и спланировать проверку улучшений.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-EFDCEF3EBA81D67B6686 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-EFDCEF3EBA81D67B6686 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

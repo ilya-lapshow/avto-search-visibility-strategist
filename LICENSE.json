@@ -1,7 +1,7 @@
 {
   "id": "AS45-EFDCEF3EBA81D67B6686",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Стратег поисковой видимости и цитируемости в ИИ",
   "agent": "avto-search-visibility-strategist",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "e271c1b54ee95517b61828b4a37303918ee4e2ffc1c7d980fa044ff5f52cdf2c"
+  "licensee": "public",
+  "terms_sha256": "d90e93f7b042672b0b24aa64c4600bb07a2ca36dc88b658dfbaf79d8feaba9db",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
